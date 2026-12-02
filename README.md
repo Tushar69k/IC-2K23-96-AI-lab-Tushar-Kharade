@@ -10,3 +10,9 @@ Roll number: IC-2K23-96
 | 2 | Missionaries and Cannibals | BFS |
 | 3 | Sudoku | Backtracking |
 
+## Lab 2
+
+| Set | Problem | Method |
+| --- | --- | --- |
+| 9 | Intelligent Travel Planner (Prolog) | Graph Search (DFS), Backtracking & Route Optimization |
+
